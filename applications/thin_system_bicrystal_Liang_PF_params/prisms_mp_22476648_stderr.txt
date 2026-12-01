@@ -1,0 +1,14 @@
+
+Currently Loaded Modules:
+  1) gmp/6.2.1    4) zlib/1.2.11        7) numactl/2.0.14      10) modtree/cpu
+  2) mpfr/4.0.2   5) gcc/11.2.0         8) openmpi/4.0.6
+  3) mpc/1.1.0    6) libfabric/1.12.0   9) xalt/2.10.45   (S)
+
+  Where:
+   S:  Module is Sticky, requires --force to unload or purge
+
+ 
+
+[2026-11-30T18:47:49.004] error: *** STEP 22476648.0 ON a308 CANCELLED AT 2026-11-30T18:47:49 DUE TO TIME LIMIT ***
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+[2026-11-30T18:47:49.005] error: *** JOB 22476648 ON a308 CANCELLED AT 2026-11-30T18:47:49 DUE TO TIME LIMIT ***
