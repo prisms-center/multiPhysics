@@ -75,7 +75,7 @@ template <int dim> void crystalPlasticity<dim>::update_twin_mask() {
                     {
                       delta_orderparam = std::max(this->twinfraction_iter1[cellID][q][idx] - twinfraction_conv[cellID][q][idx], 0.0);
 
-                      local_op_change += delta_orderparam;
+                      local_op_change += delta_orderparam * fe_values.get_quadrature().weight(q);
 
                       if (delta_orderparam > 0.0)
                         {
@@ -218,7 +218,7 @@ template <int dim> void crystalPlasticity<dim>::update_twin_mask() {
       }
     
     double total_op_change = Utilities::MPI::sum(local_op_change, this->mpi_communicator);
-    this->pcout << "Integrated change in the order parameter: " << total_op_change << std::endl;
+    this->pcout << "Number of twinned elements since last update: " << total_op_change << std::endl;
 
 }
 
